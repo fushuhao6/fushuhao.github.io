@@ -1,8 +1,8 @@
 # Basic Information 
 title: Shuhao Fu
-position: Ph.D. Candidate
-affiliation: UCLA
-email: fushuhao (at) g.ucla.edu
+position: Postdoc
+affiliation: Santa Fe Institute
+email: fushuhao6 (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -13,7 +13,7 @@ canonical: https://minimal-light-theme.yliu.me/
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=HON7jqMAAAAJ&hl=en
-cv_link: assets/files/Shuhao_Fu_CV.pdf
+#cv_link: assets/files/Shuhao_Fu_CV.pdf
 github_link: https://github.com/fushuhao6
 linkedin: https://www.linkedin.com/in/shuhao-fu-086829104/
 #twitter: https://twitter.com/

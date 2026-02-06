@@ -1,5 +1,13 @@
 main:
 
+  - title: Evaluating Compositional Scene Understanding in Multimodal Generative Models
+    authors: <strong>Shuhao Fu*</strong>, Andrew Lee*, Anna Wang, Ida Momennejad, Trevor Bihl, Hongjing Lu, Taylor Webb
+    conference_short: TMLR
+    conference: Transactions of Machine Learning Research, 2025.
+    pdf: https://arxiv.org/pdf/2503.23125
+    code: https://github.com/andrewjlee0/evaluating_compositionality_VLMs
+    image: ./assets/img/tmlr.png
+
   - title: Zero-shot visual reasoning through probabilistic analogical mapping
     authors: Taylor Webb*, <strong>Shuhao Fu*</strong>, Trevor Bihl, Keith J Holyoak, Hongjing Lu (*Equal contribution)
     conference_short: Nat Comm
@@ -14,13 +22,6 @@ main:
     pdf: https://onlinelibrary.wiley.com/doi/pdf/10.1111/cogs.13347
     image: ./assets/img/car_analogy.png
 
-  - title: Human similarity judgments of emojis support alignment of conceptual systems across modalities
-    authors: Bryor Snefjella, Yiling Yun, <strong>Shuhao Fu</strong>, Hongjing Lu
-    conference_short: CogSci
-    conference: Proceedings of the Annual Meeting of the Cognitive Science Society, 45(45), 2023.
-    pdf: https://escholarship.org/content/qt1tm9621h/qt1tm9621h.pdf
-    image: ./assets/img/emoji.png
-
   - title: Domain adaptive relational reasoning for 3d multi-organ segmentation
     authors: <strong>Shuhao Fu</strong>, Yongyi Lu, Yan Wang, Yuyin Zhou, Wei Shen, Elliot Fishman, Alan Yuille
     conference_short: MICCAI
@@ -28,12 +29,3 @@ main:
     pdf: https://arxiv.org/pdf/2005.09120
     image: ./assets/img/miccai.png
     notes: Early Accept
-
-  - title: Attack-Resistant Federated Learning with Residual-based Reweighting
-    authors: <strong>Shuhao Fu</strong>, Chulin Xie, Bo Li, Qifeng Chen
-    conference_short: RSEML
-    conference: "AAAI 2021 Workshop: Towards Robust, Secure and Efficient Machine Learning <strong>(RSEML)</strong>, 2021."
-    pdf: https://arxiv.org/pdf/1912.11464
-    code: https://github.com/fushuhao6/Attack-Resistant-Federated-Learning
-    image: ./assets/img/arfl.png
-    notes: Bachelor's thesis
