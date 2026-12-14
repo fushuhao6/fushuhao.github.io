@@ -6,3 +6,6 @@ Gemfile.lock
 .jekyll-cache
 git-update.sh
 .idea
+
+# Keep the CV local, not published
+assets/files/Shuhao_Fu_CV.pdf

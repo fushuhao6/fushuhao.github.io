@@ -1,9 +1,32 @@
 main:
 
+  - title: Multimodal Function Vectors for Visual Relations
+    authors: <strong>Shuhao Fu</strong>, Esther A. Goldberg, Ying Nian Wu, Hongjing Lu
+    conference_short: ICML
+    conference: Proceedings of the 43rd International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
+    pdf: https://proceedings.mlr.press/v306/fu26e.html
+    code: https://github.com/fushuhao6/Multimodal-Function-Vector
+    image: ./assets/img/function_vector.png
+
+  - title: Hierarchical abstraction drives human-like 3-D shape processing in deep learning models
+    authors: <strong>Shuhao Fu</strong>, Philip J. Kellman, Hongjing Lu
+    conference_short: PLOS CB
+    conference: PLOS Computational Biology, 22(3), e1014047 (2026).
+    pdf: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014047
+    code: https://github.com/fushuhao6/hierarchical_abstraction_in_3D_object_recognition
+    image: ./assets/img/3dpoint.png
+
+  - title: Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning
+    authors: Claas Beger, Ryan Yi, <strong>Shuhao Fu</strong>, Kaleda Denton, Arseny Moskvichev, Sarah W. Tsai, Sivasankaran Rajamanickam, Melanie Mitchell
+    conference_short: NeurIPS
+    conference: Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
+    pdf: https://arxiv.org/pdf/2510.02125
+    image: ./assets/img/conceptarc.png
+
   - title: Evaluating Compositional Scene Understanding in Multimodal Generative Models
     authors: <strong>Shuhao Fu*</strong>, Andrew Lee*, Anna Wang, Ida Momennejad, Trevor Bihl, Hongjing Lu, Taylor Webb
     conference_short: TMLR
-    conference: Transactions of Machine Learning Research, 2025.
+    conference: Transactions on Machine Learning Research, 2025.
     pdf: https://arxiv.org/pdf/2503.23125
     code: https://github.com/andrewjlee0/evaluating_compositionality_VLMs
     image: ./assets/img/tmlr.png
@@ -11,21 +34,6 @@ main:
   - title: Zero-shot visual reasoning through probabilistic analogical mapping
     authors: Taylor Webb*, <strong>Shuhao Fu*</strong>, Trevor Bihl, Keith J Holyoak, Hongjing Lu (*Equal contribution)
     conference_short: Nat Comm
-    conference: Nature Communication 14, 5144 (2023).
+    conference: Nature Communications 14, 5144 (2023).
     pdf: https://arxiv.org/pdf/2209.15087
     image: ./assets/img/visipam.png
-
-  - title: "Two Computational Approaches to Visual Analogy: Task-Specific Models Versus Domain-General Mapping"
-    authors: Nicholas Ichien, Qing Liu, <strong>Shuhao Fu</strong>, Keith J. Holyoak, Alan L. Yuille, Hongjing Lu
-    conference_short: CogSci
-    conference: "Cognitive Science, 47: e13347 (2023)."
-    pdf: https://onlinelibrary.wiley.com/doi/pdf/10.1111/cogs.13347
-    image: ./assets/img/car_analogy.png
-
-  - title: Domain adaptive relational reasoning for 3d multi-organ segmentation
-    authors: <strong>Shuhao Fu</strong>, Yongyi Lu, Yan Wang, Yuyin Zhou, Wei Shen, Elliot Fishman, Alan Yuille
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2005.09120
-    image: ./assets/img/miccai.png
-    notes: Early Accept
